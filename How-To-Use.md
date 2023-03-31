@@ -1,6 +1,6 @@
 ## Contents
 
-1. GTA:O Menu
+1. [GTA:O Menu](https://github.com/ach-git/gtaLib/wiki/How-To-Use#gtao-menu)
 2. 🚧 Work in progress
 
 ## GTA:O Menu
