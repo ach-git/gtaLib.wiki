@@ -1,7 +1,7 @@
 ## Contents
 
-1. [Installation]()
-2. [Basic configuration]()
+1. [Installation](https://github.com/ach-git/gtaLib/wiki/Getting-Started#installation)
+2. [Basic configuration](https://github.com/ach-git/gtaLib/wiki/Getting-Started#basic-configuration)
 
 ## Installation
 
