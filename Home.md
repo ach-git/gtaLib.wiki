@@ -2,10 +2,10 @@
 
 ## Index of the wiki
 
-1. [Getting Started](https://github.com/)
-2. [How it Works](https://github.com/)
-3. [How To Use](https://github.com/)
-4. [How To Help](https://github.com/)
+1. [Getting Started](https://github.com/ach-git/gtaLib/wiki/Getting-Started)
+2. [How it Works](https://github.com/ach-git/gtaLib/wiki/How-it-Works)
+3. [How To Use](https://github.com/ach-git/gtaLib/wiki/How-To-Use)
+4. [How To Help Us](https://github.com/ach-git/gtaLib/wiki/How-To-Help-Us)
 
 ## What is GTA Library
 
