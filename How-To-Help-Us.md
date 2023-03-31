@@ -1,5 +1,9 @@
 ## Join us!
 
+### How to contribute:
+
+You can contribute by making pull request, reporting bug or creating issue.
+
 ### Our team:
 
 > **Creator**
